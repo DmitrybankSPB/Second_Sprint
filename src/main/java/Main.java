@@ -18,8 +18,8 @@ public class Main {
 
         ShoppingCart cart = new ShoppingCart(eat);
 
-        System.out.println("Общая сумма товаров без скидки = " + cart.getFullPrice());
-        System.out.println("Сумма товаров со скидкой = " + cart.getPriceWithDiscount());
-        System.out.println("Сумма всех вегетарианских продуктов без скидки = " + cart.getPriceVegetarian());
+        System.out.printf("Общая сумма товаров без скидки = %.2f%n", cart.getFullPrice());
+        System.out.printf("Сумма товаров со скидкой = %.2f%n", cart.getPriceWithDiscount());
+        System.out.printf("Сумма всех вегетарианских продуктов без скидки = %.2f%n", cart.getPriceVegetarian());
     }
 }
